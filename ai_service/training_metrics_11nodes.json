@@ -1,0 +1,32 @@
+{
+  "15": {
+    "mae": 1.346,
+    "rmse": 1.6756,
+    "mape": 3.4429
+  },
+  "30": {
+    "mae": 1.3612,
+    "rmse": 1.6969,
+    "mape": 3.4808
+  },
+  "45": {
+    "mae": 1.3772,
+    "rmse": 1.7138,
+    "mape": 3.5199
+  },
+  "60": {
+    "mae": 1.3684,
+    "rmse": 1.7077,
+    "mape": 3.5001
+  },
+  "model_selection": {
+    "strategy": "direct_multi_horizon_supervision",
+    "reason": "avoid cumulative error from rolling single-step prediction on 30/45/60 minute horizons"
+  },
+  "dataset": {
+    "train_version": "train_20260508120000",
+    "aligned_rows": 28622,
+    "bucket_minutes": 5,
+    "window_size": 12
+  }
+}
