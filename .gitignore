@@ -43,6 +43,9 @@ model/artifacts/
 model/generated/
 model/model/
 
+# ─── 数据库备份 ──────────────────────────────────────────────
+deploy_backup/
+
 # ─── Claude Code 本地配置 ─────────────────────────────────────
 .claude/
 

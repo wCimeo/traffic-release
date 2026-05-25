@@ -126,12 +126,6 @@ CREATE DATABASE traffic CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 - `traffic_flow_mock`
 - `predictions`
 
-如果你想快速得到一套现成数据，也可以直接导入仓库内的模拟数据：
-
-```bash
-mysql -u root -p traffic < deploy_backup/traffic_20260510.sql
-```
-
 ### 4. 启动 AI 服务
 
 ```bash
@@ -316,7 +310,6 @@ traffic-system/
 ├── ai_service/             # Flask 推理服务
 ├── collector/              # 真实/模拟交通采集器
 ├── model/                  # 训练脚本、训练数据与模型产物
-├── deploy_backup/          # 可选 SQL 备份
 ├── test/                   # 测试脚本
 ├── .env.example            # 根目录环境变量示例
 └── README.md
